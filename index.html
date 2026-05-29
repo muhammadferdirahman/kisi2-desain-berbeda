@@ -1,128 +1,283 @@
-```html
 <!DOCTYPE html>
 <html lang="id">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Portfolio - Muhammad Ferdi Rahman</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio Muhammad Ferdi Rahman</title>
 
-<link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
 <header>
+
     <img src="img/ferdi.jpg" alt="Muhammad Ferdi Rahman" class="profile-img">
 
     <h1>Muhammad Ferdi Rahman</h1>
-    <p>Mahasiswa Teknologi Informasi | Web Developer Pemula | Tech Enthusiast</p>
+
+    <p>
+        NIM 240131065 | Mahasiswa Teknologi Informasi
+    </p>
 
     <nav>
         <a href="#tentang">Tentang</a>
         <a href="#skill">Skill</a>
+        <a href="#jadwal">Jadwal</a>
         <a href="#hobi">Hobi</a>
+        <a href="#lokasi">Lokasi</a>
         <a href="#kontak">Kontak</a>
     </nav>
+
 </header>
 
 <div class="container">
 
+    <!-- TENTANG -->
     <section class="card" id="tentang">
+
         <h2>Tentang Saya</h2>
 
         <p>
-            Halo! Nama saya <b>Muhammad Ferdi Rahman</b>,
+            Halo, saya <strong>Muhammad Ferdi Rahman</strong>,
             mahasiswa Program Studi Teknologi Informasi.
-            Saya memiliki minat dalam bidang pemrograman,
-            pengembangan website, desain antarmuka, dan teknologi digital.
+            Saya memiliki minat dalam bidang teknologi,
+            pemrograman, pengembangan website, dan aplikasi.
         </p>
 
         <br>
 
         <p>
-            Saya senang mempelajari hal-hal baru yang berkaitan
-            dengan dunia IT serta terus mengembangkan kemampuan
-            melalui berbagai proyek dan tugas perkuliahan.
+            Saya senang mempelajari hal-hal baru,
+            mengembangkan kemampuan di bidang IT,
+            serta terus belajar mengikuti perkembangan teknologi.
         </p>
+
     </section>
 
+    <!-- SKILL (PROBLEM SOLVING DIHAPUS) -->
     <section class="card" id="skill">
+
         <h2>Skill Saya</h2>
 
         <div class="skills">
+
             <div class="skill-box">
                 <h3>💻 HTML & CSS</h3>
-                <p>Membuat tampilan website responsif.</p>
+                <p>
+                    Mampu membuat website sederhana menggunakan HTML dan CSS serta mengatur layout dasar agar rapi dan responsif.
+                </p>
             </div>
 
             <div class="skill-box">
-                <h3>⚙️ C#</h3>
-                <p>Membuat aplikasi desktop menggunakan Visual Studio.</p>
+                <h3>⚙️ C# (Visual Studio)</h3>
+                <p>
+                    Mampu membuat aplikasi desktop sederhana menggunakan C# seperti form input dan aplikasi dasar CRUD.
+                </p>
             </div>
 
             <div class="skill-box">
                 <h3>📱 Flutter</h3>
-                <p>Mengembangkan aplikasi mobile sederhana.</p>
+                <p>
+                    Mampu membuat aplikasi mobile sederhana menggunakan Flutter dengan widget dasar dan UI sederhana.
+                </p>
             </div>
 
             <div class="skill-box">
                 <h3>🗄️ MySQL</h3>
-                <p>Mengelola database dan query SQL.</p>
+                <p>
+                    Mampu membuat dan mengelola database serta menggunakan query dasar seperti SELECT, INSERT, UPDATE, dan DELETE.
+                </p>
             </div>
+
         </div>
+
     </section>
 
+    <!-- JADWAL -->
+    <section class="card" id="jadwal">
+
+        <h2>Jadwal Kegiatan</h2>
+
+        <div class="table-container">
+
+            <table>
+
+                <tr>
+                    <th colspan="4">
+                        JADWAL KEGIATAN MUHAMMAD FERDI RAHMAN
+                    </th>
+                </tr>
+
+                <tr>
+                    <th>Hari</th>
+                    <th>Jam</th>
+                    <th>Kegiatan</th>
+                    <th>Keterangan</th>
+                </tr>
+
+                <tr>
+                    <td>Senin</td>
+                    <td>08.00 - 16.30</td>
+                    <td>Bekerja</td>
+                    <td>Aktivitas pekerjaan</td>
+                </tr>
+
+                <tr>
+                    <td>Selasa</td>
+                    <td>08.00 - 16.30</td>
+                    <td>Bekerja</td>
+                    <td>Aktivitas pekerjaan</td>
+                </tr>
+
+                <tr>
+                    <td>Rabu</td>
+                    <td>08.00 - 16.30</td>
+                    <td>Bekerja</td>
+                    <td>Aktivitas pekerjaan</td>
+                </tr>
+
+                <tr>
+                    <td>Kamis</td>
+                    <td>08.00 - 16.30</td>
+                    <td>Bekerja</td>
+                    <td>Aktivitas pekerjaan</td>
+                </tr>
+
+                <tr>
+                    <td rowspan="2">Jumat</td>
+                    <td>08.00 - 11.00</td>
+                    <td>Bekerja</td>
+                    <td>Aktivitas pekerjaan</td>
+                </tr>
+
+                <tr>
+                    <td>13.00 - 21.00</td>
+                    <td>Kuliah</td>
+                    <td>Mengikuti perkuliahan di kampus</td>
+                </tr>
+
+                <tr>
+                    <td>Sabtu</td>
+                    <td>08.00 - 21.00</td>
+                    <td>Kuliah</td>
+                    <td>Mengikuti perkuliahan di kampus</td>
+                </tr>
+
+                <tr>
+                    <td>Minggu</td>
+                    <td>Libur</td>
+                    <td>Sepak Bola & Bersantai</td>
+                    <td>Waktu bersama keluarga</td>
+                </tr>
+
+            </table>
+
+        </div>
+
+    </section>
+
+    <!-- HOBI -->
     <section class="card" id="hobi">
-        <h2>Hobi</h2>
+
+        <h2>Hobi Saya</h2>
 
         <div class="hobi">
 
             <div class="hobi-card">
-                <img src="img/game.jpg" alt="Gaming">
-                <div>
-                    <h3>🎮 Gaming</h3>
-                    <p>Bermain game untuk hiburan sekaligus melatih strategi.</p>
+
+                <img src="img/pubg.jpg" alt="PUBG">
+
+                <div class="content">
+                    <h3>🎮 Bermain PUBG</h3>
+                    <p>
+                        Saya senang bermain PUBG bersama teman-teman
+                        untuk mengisi waktu luang dan melatih strategi.
+                    </p>
                 </div>
+
             </div>
 
             <div class="hobi-card">
-                <img src="img/movie.jpg" alt="Nonton">
-                <div>
-                    <h3>🎬 Menonton</h3>
-                    <p>Menonton film dan anime sebagai sarana hiburan.</p>
+
+                <img src="img/bola.jpg" alt="Sepak Bola">
+
+                <div class="content">
+                    <h3>⚽ Sepak Bola</h3>
+                    <p>
+                        Sepak bola merupakan olahraga favorit saya
+                        untuk menjaga kesehatan dan kebugaran tubuh.
+                    </p>
                 </div>
+
             </div>
 
             <div class="hobi-card">
-                <img src="img/book.jpg" alt="Membaca">
-                <div>
-                    <h3>📚 Membaca</h3>
-                    <p>Menambah wawasan dan pengetahuan melalui buku.</p>
+
+                <img src="img/musik.jpg" alt="Musik">
+
+                <div class="content">
+                    <h3>🎵 Mendengarkan Musik</h3>
+                    <p>
+                        Musik membantu saya lebih rileks
+                        saat belajar maupun beraktivitas.
+                    </p>
                 </div>
+
             </div>
 
         </div>
+
     </section>
 
+    <!-- LOKASI -->
+    <section class="card" id="lokasi">
+
+        <h2>Lokasi Saya 📍</h2>
+
+        <p>
+            Desa Riwa, Kecamatan Batu Mandi,
+            Kabupaten Balangan, Kalimantan Selatan.
+        </p>
+
+        <br>
+
+        <iframe
+        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d15945.182802119492!2d115.43598572789831!3d-2.4078305222271656!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2de544e65672747f%3A0xd2eb57ddcbd6fe9f!2sRiwa%2C%20Kec.%20Batu%20Mandi%2C%20Kabupaten%20Balangan%2C%20Kalimantan%20Selatan!5e0!3m2!1sid!2sid!4v1780070762121!5m2!1sid!2sid"
+        width="100%"
+        height="350"
+        style="border:0;"
+        allowfullscreen=""
+        loading="lazy">
+        </iframe>
+
+    </section>
+
+    <!-- KONTAK -->
     <section class="card" id="kontak">
+
         <h2>Hubungi Saya</h2>
 
         <form>
-            <input type="text" placeholder="Nama Anda" required>
 
-            <input type="email" placeholder="Email Anda" required>
+            <input type="text" placeholder="Masukkan Nama Anda" required>
+            <input type="email" placeholder="Masukkan Email Anda" required>
+            <textarea rows="5" placeholder="Tulis pesan Anda"></textarea>
 
-            <textarea rows="5" placeholder="Tulis pesan..."></textarea>
+            <button type="submit">
+                Kirim Pesan
+            </button>
 
-            <button type="submit">Kirim Pesan</button>
         </form>
+
     </section>
 
 </div>
 
 <footer>
-    <p>© 2026 Muhammad Ferdi Rahman | Portfolio Website</p>
+    <p>
+        © 2026 Muhammad Ferdi Rahman | Teknologi Informasi
+    </p>
 </footer>
 
 </body>
 </html>
-```
